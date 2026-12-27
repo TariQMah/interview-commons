@@ -200,7 +200,7 @@ function SubjectView({ index, subject }: { index: Index; subject: Subject }) {
                         <path d="m4 6 4 4 4-4" />
                       </svg>
                     </summary>
-                    <TopicChips topics={topics} kind="mcq" lang={lang} to={(topic) => `/practice/${subject.slug}?topic=${topic.slug}`} />
+                    <TopicChips topics={topics} kind="mcq" lang={lang} seenBy={seenBy} to={(topic) => `/practice/${subject.slug}?topic=${topic.slug}`} />
                   </details>
                 </li>
               );
